@@ -190,6 +190,7 @@ projects = [
   { repo = "respanai/respan-gateway", desc = "Rust LLM gateway that serves MCP servers and tool APIs to any model behind one OpenAI-compatible endpoint." },
   { repo = "yabaninai/yabanin-core", desc = "Self-hosted Go gateway with OpenAI- and Anthropic-compatible APIs, routing, access controls and usage tracking; Developer Preview." },
   { repo = "Rayyan-Oumlil/OpenProxyAI", desc = "Self-hosted gateway that routes each request by data class, with policy checks, an audit trail, budgets and MCP tool control." },
+  { repo = "shihabshahrier/freelm", desc = "Python and TypeScript library and local OpenAI-compatible server that pools official free LLM tiers with key rotation and failover." },
 ]
 
 [[category]]
