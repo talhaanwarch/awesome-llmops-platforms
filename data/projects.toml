@@ -190,6 +190,8 @@ projects = [
   { repo = "respanai/respan-gateway", desc = "Rust LLM gateway that serves MCP servers and tool APIs to any model behind one OpenAI-compatible endpoint." },
   { repo = "yabaninai/yabanin-core", desc = "Self-hosted Go gateway with OpenAI- and Anthropic-compatible APIs, routing, access controls and usage tracking; Developer Preview." },
   { repo = "Rayyan-Oumlil/OpenProxyAI", desc = "Self-hosted gateway that routes each request by data class, with policy checks, an audit trail, budgets and MCP tool control." },
+  { repo = "BlockRunAI/ClawRouter", desc = "Local OpenAI-compatible proxy for AI agents that picks a model for each request and forwards it to BlockRun's hosted catalog of about 90 models." },
+  { repo = "BlockRunAI/router-core", desc = "Constraint-first routing library: drops models that cannot meet a request's hard requirements, then ranks the rest on task fit, cost, speed and reliability, locally and deterministically." },
 ]
 
 [[category]]
