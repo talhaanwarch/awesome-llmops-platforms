@@ -190,6 +190,7 @@ projects = [
   { repo = "respanai/respan-gateway", desc = "Rust LLM gateway that serves MCP servers and tool APIs to any model behind one OpenAI-compatible endpoint." },
   { repo = "yabaninai/yabanin-core", desc = "Self-hosted Go gateway with OpenAI- and Anthropic-compatible APIs, routing, access controls and usage tracking; Developer Preview." },
   { repo = "Rayyan-Oumlil/OpenProxyAI", desc = "Self-hosted gateway that routes each request by data class, with policy checks, an audit trail, budgets and MCP tool control." },
+  { repo = "pjrpjr/compute-token-egress-empire", desc = "MIT LLM cost-routing gateway and FinOps MCP server with LiteLLM/Portkey/Helicone adapters and exact-Fraction AWS/GCP/R2-2027 egress auditing." },
 ]
 
 [[category]]
