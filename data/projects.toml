@@ -194,6 +194,7 @@ projects = [
   { repo = "BlockRunAI/ClawRouter", desc = "Local OpenAI-compatible proxy for AI agents that picks a model for each request and forwards it to BlockRun's hosted catalog of about 90 models." },
   { repo = "BlockRunAI/router-core", desc = "Constraint-first routing library: drops models that cannot meet a request's hard requirements, then ranks the rest on task fit, cost, speed and reliability, locally and deterministically." },
   { repo = "shihabshahrier/freelm", desc = "Python and TypeScript library and local OpenAI-compatible server that pools official free LLM tiers with key rotation and failover." },
+  { repo = "qucelerate/ai-gateway", desc = "Self-hosted Rust AI gateway with an OpenAI-style API, budgets and rate limits per organization, team and API key, a priced model catalog and request tracing." },
 ]
 
 [[category]]
