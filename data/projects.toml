@@ -120,6 +120,7 @@ projects = [
   { repo = "AgnostAI/create-evals", desc = "Coding-agent skill that runs your agent on realistic cases and turns the failures it finds into eval tests." },
   { repo = "cuihuan/llm-gateway-bench", desc = "Black-box tests of OpenAI-compatible gateways, not models: latency, throughput, price multiple, fake streaming, usage inflation and context truncation." },
   { repo = "Traigent/Traigent", desc = "Python SDK that runs model and parameter configurations of an AI agent on your eval dataset and reports accuracy, and cost where it can be measured, for each configuration." },
+  { repo = "forevercrab321-svg/leevar-battery", desc = "Local battery of 18 tests for AI agent behavior, graded by a judge model you choose, with a fix explanation for each failed test." },
 ]
 
 [[category]]
