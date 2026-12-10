@@ -225,4 +225,5 @@ projects = [
   { repo = "newdee/prompt-shelf", desc = "Lightweight prompt management system." },
   { repo = "promptphp/deck", desc = "Laravel package for versioned prompts with A/B testing." },
   { repo = "promptdesk/promptdesk", desc = "Create, organize and evaluate prompts." },
+  { repo = "PromptPotter/prompt-potter-optimizer", desc = "Optimizer toolbox that tunes prompts with model and pipeline settings against labeled examples: a Bayesian race, one grader and cost ledger for every optimizer it runs, and an MCP server.", license = "MIT-RG", source_available = true },
 ]
