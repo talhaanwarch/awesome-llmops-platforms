@@ -193,6 +193,7 @@ projects = [
   { repo = "voidmind-io/voidllm", desc = "Self-hosted Go gateway with an OpenAI-compatible API, org/team/user/key access control, rate limits, token budgets and failover.", license = "BUSL-1.1", source_available = true },
   { repo = "BlockRunAI/ClawRouter", desc = "Local OpenAI-compatible proxy for AI agents that picks a model for each request and forwards it to BlockRun's hosted catalog of about 90 models." },
   { repo = "BlockRunAI/router-core", desc = "Constraint-first routing library: drops models that cannot meet a request's hard requirements, then ranks the rest on task fit, cost, speed and reliability, locally and deterministically." },
+  { repo = "shihabshahrier/freelm", desc = "Python and TypeScript library and local OpenAI-compatible server that pools official free LLM tiers with key rotation and failover." },
 ]
 
 [[category]]
