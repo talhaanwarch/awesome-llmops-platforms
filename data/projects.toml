@@ -144,6 +144,7 @@ projects = [
   { repo = "protectai/llm-guard", desc = "Input and output scanners for LLM interactions." },
   { repo = "protectai/rebuff", desc = "Prompt-injection detector." },
   { repo = "deadbits/vigil-llm", desc = "Detects prompt injections and jailbreaks in LLM inputs." },
+  { repo = "adaqus/voidwall", desc = "Self-hosted Rust proxy and HTTP API that blocks prompt injection, personal data and secrets in LLM requests and responses, with rules and local ONNX classifiers." },
   { repo = "ZenGuard-AI/fast-llm-security-guardrails", desc = "Guardrails for prompt injection, PII and topic control." },
   { repo = "trylonai/gateway", desc = "Self-hosted LLM firewall with configurable guardrails.", license = "BUSL-1.1", source_available = true },
   { repo = "arekusandr/last_layer", desc = "Low-latency prompt-injection and jailbreak detection." },
