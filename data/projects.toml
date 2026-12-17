@@ -68,6 +68,7 @@ projects = [
   { repo = "dunetrace/dunetrace", desc = "Runtime reliability checks for AI agents.", license = "Apache-2.0" },
   { repo = "radicalbit/radicalbit-ai-monitoring", desc = "Monitoring for ML models and LLMs in production." },
   { repo = "llmbrake/llmbrake", desc = "TypeScript library that tracks LLM cost per customer from token usage and enforces a monthly dollar budget for each." },
+  { repo = "AllWorksAI/llm-budget-guard-pro", desc = "Offline CLI that attributes LLM spend by team and project, reconciles usage against provider cost exports, and gates CI spend regressions." },
 ]
 
 [[category]]
