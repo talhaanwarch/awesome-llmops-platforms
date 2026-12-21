@@ -133,6 +133,7 @@ projects = [
   { repo = "msoedov/agentic_security", desc = "Vulnerability scanner and red-teaming kit for LLM apps." },
   { repo = "cyberark/FuzzyAI", desc = "Automated fuzzing to find jailbreaks in LLMs." },
   { repo = "Frank-Masciopinto/ironheights", desc = "Static scanner for AI agent skills and MCP configs that flags prompt injection, credential reads and remote-exec installs before install." },
+  { repo = "swarmproof/costbomb", desc = "Fuzzes AI agent loops and tool-calling gateways against runaway token spend and denial-of-wallet failure modes." },
 ]
 
 [[category]]
