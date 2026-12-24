@@ -121,6 +121,7 @@ projects = [
   { repo = "cuihuan/llm-gateway-bench", desc = "Black-box tests of OpenAI-compatible gateways, not models: latency, throughput, price multiple, fake streaming, usage inflation and context truncation." },
   { repo = "Traigent/Traigent", desc = "Python SDK that runs model and parameter configurations of an AI agent on your eval dataset and reports accuracy, and cost where it can be measured, for each configuration." },
   { repo = "forevercrab321-svg/leevar-battery", desc = "Local battery of 18 tests for AI agent behavior, graded by a judge model you choose, with a fix explanation for each failed test." },
+  { repo = "botlookout/support-bot-tests", desc = "40 test questions for customer support AI agents with pass and fail rules for each, and a script that turns the replies into a scorecard." },
 ]
 
 [[category]]
