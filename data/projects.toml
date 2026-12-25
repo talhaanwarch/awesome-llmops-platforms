@@ -213,6 +213,7 @@ projects = [
   { repo = "IBM/mcp-context-forge", desc = "Gateway and registry in front of MCP, A2A and REST services." },
   { repo = "APIParkLab/APIPark", desc = "AI and API gateway with an API developer portal." },
   { repo = "KIvanow/spend-brake", desc = "Egress proxy that enforces hard dollar caps on the paid APIs agents call, per key, agent and session.", license = "Apache-2.0 + EE" },
+  { repo = "NyxSynth/nyxsynth-mcp", desc = "Zero-dependency Python 3.12 stdio MCP server enforcing AI agent spend caps, SQLite WAL crash-safe HTTP 402 reservations, and kill switches." },
 ]
 
 [[category]]
