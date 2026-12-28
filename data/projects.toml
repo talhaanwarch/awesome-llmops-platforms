@@ -133,6 +133,8 @@ projects = [
   { repo = "msoedov/agentic_security", desc = "Vulnerability scanner and red-teaming kit for LLM apps." },
   { repo = "cyberark/FuzzyAI", desc = "Automated fuzzing to find jailbreaks in LLMs." },
   { repo = "Frank-Masciopinto/ironheights", desc = "Static scanner for AI agent skills and MCP configs that flags prompt injection, credential reads and remote-exec installs before install." },
+  { repo = "trustabl/agent-reliability-analyzer", desc = "Deterministic static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits." },
+  { repo = "trustabl/agent-network-access-probe", desc = "Runs an agent tool in an OpenShell or Docker sandbox, records the network destinations it reaches and drafts a least-privilege network policy from them." },
 ]
 
 [[category]]
