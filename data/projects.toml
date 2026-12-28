@@ -84,6 +84,7 @@ name = "Evaluation and testing"
 blurb = "Score LLM outputs, run test suites and benchmarks, and catch regressions."
 projects = [
   { repo = "dataagentsai/agenttwin", desc = "Runs an AI agent in a simulated world of customers, systems, data and faults, then checks what changed in that world." },
+  { repo = "seanhudson/evalkeeper", desc = "TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost, with a weekly drift check." },
   { repo = "promptfoo/promptfoo", desc = "CLI and CI tool for testing prompts, agents and RAG, with red teaming." },
   { repo = "confident-ai/deepeval", desc = "Pytest-style evaluation framework with LLM-as-judge metrics." },
   { repo = "evalshift/evalshift-cli", desc = "Replays captured agent runs on a current and a candidate model and reports regressions with paired significance tests." },
