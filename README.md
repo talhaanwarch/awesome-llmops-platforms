@@ -162,6 +162,7 @@ Check inputs and outputs at runtime and block what should not pass.
 | 7.9k | [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable guardrails for conversational LLM systems. | Apache-2.0 | 2026-12-22 |
 | 7.7k | [guardrails](https://github.com/guardrails-ai/guardrails) | Validators that check and correct LLM inputs and outputs. | Apache-2.0 | 2026-12-22 |
 | 3.2k | [llm-guard](https://github.com/protectai/llm-guard) *(archived)* | Input and output scanners for LLM interactions. | MIT | 2026-07-08 |
+| 1.7k | [Alook](https://github.com/alookai/alook) | Open-source team chat workspace for local coding agents with local hard-block PII guardrails and shared-channel human oversight ([alook.ai](https://alook.ai)). | Apache-2.0 | 2026-12-29 |
 | 1.5k | [rebuff](https://github.com/protectai/rebuff) *(archived)* | Prompt-injection detector. | Apache-2.0 | 2024-08-07 |
 | 514 | [vigil-llm](https://github.com/deadbits/vigil-llm) *(inactive)* | Detects prompt injections and jailbreaks in LLM inputs. | Apache-2.0 | 2024-01-31 |
 | 182 | [gateway](https://github.com/trylonai/gateway) *(inactive)* | Self-hosted LLM firewall with configurable guardrails. | BUSL-1.1 † | 2025-06-25 |
