@@ -77,6 +77,7 @@ projects = [
   { repo = "traceloop/openllmetry", desc = "OpenTelemetry instrumentation for LLM providers, vector DBs and frameworks (Python)." },
   { repo = "Arize-ai/openinference", desc = "OpenTelemetry semantic conventions and instrumentation for AI apps." },
   { repo = "traceloop/openllmetry-js", desc = "OpenTelemetry instrumentation for LLM apps (TypeScript)." },
+  { repo = "ctxflow-sh/ctxflow-edge", desc = "OpenTelemetry SDKs for Python, Node.js and PHP that record the document, version and chunk behind each agent retrieval." },
 ]
 
 [[category]]
