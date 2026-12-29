@@ -104,6 +104,7 @@ projects = [
   { repo = "JudgmentLabs/judgeval", desc = "Evals and monitoring for agents." },
   { repo = "harbor-framework/harbor", desc = "Framework for evaluating and improving agents." },
   { repo = "hegelai/prompttools", desc = "Tools for prompt testing and experiments across models and vector DBs." },
+  { repo = "seo-seo/prompt-acceptance-first", desc = "Acceptance-criteria gate for LLM prompts: failable must, must_not, format, length and term checks, A/B/C evidence grading, and a local PASS/FAIL/UNKNOWN verdict runner." },
   { repo = "langchain-ai/openevals", desc = "Ready-made evaluators for LLM apps." },
   { repo = "braintrustdata/autoevals", desc = "Library of evaluators for scoring AI model outputs." },
   { repo = "relari-ai/continuous-eval", desc = "Data-driven, modular evaluation for LLM pipelines." },
